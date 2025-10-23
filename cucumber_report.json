@@ -1,0 +1,646 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "cart-functionality;cart-functionality-validation",
+        "keyword": "Scenario",
+        "line": 2,
+        "name": "cart functionality validation",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 579904100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "the user logs in to the application with valid credentials",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Cart_Stepdef.js:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 876481200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 4,
+            "name": "the user adds products to the cart",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Cart_Stepdef.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 59681199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "click on cart icon",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Cart_Stepdef.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 838099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "the cart should display the added items",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Cart_Stepdef.js:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 144050700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "the cart item details should be correct",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Cart_Stepdef.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9022099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "the user clicks on the Continue Shopping button",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Cart_Stepdef.js:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 67617200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "the user should navigate to the products page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Cart_Stepdef.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1422400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "the user navigates back to the cart page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Cart_Stepdef.js:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14015000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "clicks on the Checkout button",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Cart_Stepdef.js:75"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 51072300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "the user should be navigated to the checkout page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Cart_Stepdef.js:79"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1046299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 429906199
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "cart-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Cart Functionality",
+    "tags": [],
+    "uri": "features\\Cart.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "checkout1-page-feature;checkout:-your-information-page-ui-validation",
+        "keyword": "Scenario",
+        "line": 2,
+        "name": "Checkout: Your Information page UI validation",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 489723499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "User is logged in and on Products page and clicks on the Checkout button",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Checkout_1stepdef.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1673599200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 4,
+            "name": "Verify that user is on Checkout: Your Information page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Checkout_1stepdef.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4429799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "Checkout: Your Information page UI validation",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Checkout_1stepdef.js:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 56782799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "Click on Continue button and navigate to Checkout: Overview page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Checkout_1stepdef.js:60"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 368492199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 312875399
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "checkout1-page-feature",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Checkout1 page feature",
+    "tags": [],
+    "uri": "features\\Checkout1page.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "checkout-overview-page-functionality;user-can-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 2,
+        "name": "User can login with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 491113199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "User is logged in and on Products page and clicks on the Checkout button, Navigate to checkoutoverview page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\CheckoutOverview_Step.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 972358099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 4,
+            "name": "Verify that user is on Checkout: Overview page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\CheckoutOverview_Step.js:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5514799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "Verify checkoutoverview page UI validation",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\CheckoutOverview_Step.js:40"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20551800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "Click on finishbutton to place the order",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\CheckoutOverview_Step.js:50"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 43531500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 305884000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "checkout-overview-page-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Checkout Overview page functionality",
+    "tags": [],
+    "uri": "features\\CheckoutOverview.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "checkoutcomplete-page-functionality;user-can-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 2,
+        "name": "User can login with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 483360200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "Login to the application and navigate to Checkout page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Checkoutcomplete_stepdef.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 950181699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 4,
+            "name": "Click on finishbutton and navigate to Checkoutcomplete page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Checkoutcomplete_stepdef.js:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49950800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "Verify that user is on Checkout: Complete page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Checkoutcomplete_stepdef.js:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5112800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "Verify the message \"THANK YOU FOR YOUR ORDER\"",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Checkoutcomplete_stepdef.js:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 329069399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1886199
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "checkoutcomplete-page-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Checkoutcomplete page functionality",
+    "tags": [],
+    "uri": "features\\Checkoutcomplete.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "swag-labs-login;user-can-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 2,
+        "name": "User can login with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 521439899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "I navigate to the login page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Login_Stepdef.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1223706099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 4,
+            "name": "I validate the login page UI",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Login_Stepdef.js:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 33951999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I enter valid username and password",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Login_Stepdef.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32957400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I click the login button",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Login_Stepdef.js:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 416798300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 307916999
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "swag-labs-login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Swag Labs Login",
+    "tags": [],
+    "uri": "features\\Login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "products-page-feature;products-page-ui-validation",
+        "keyword": "Scenario",
+        "line": 2,
+        "name": "Products page UI validation",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 547677100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "User is logged in and on Products page",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Products_Stepdef.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1554099800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 4,
+            "name": "Header section should be visible",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Products_Stepdef.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13944100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "Product list should be visible",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Products_Stepdef.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4037899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "First product details should be visible",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Products_Stepdef.js:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17215799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "Add to cart button validation",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Products_Stepdef.js:42"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 118134300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "Filter option should be visible and working",
+            "match": {
+              "location": "file:\\D:\\PlayWrightAutomation_POM\\steps\\Products_Stepdef.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 399168100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 467532300
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "products-page-feature",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Products page feature",
+    "tags": [],
+    "uri": "features\\Productspage.feature"
+  }
+]
