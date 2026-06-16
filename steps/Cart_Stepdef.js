@@ -11,7 +11,7 @@ let productspage;
 let cartpage;
 
 Before(async function () {
-    this.browser = await chromium.launch({ headless: false });
+    this.browser = await chromium.launch();
     this.context = await this.browser.newContext();
     this.page = await this.context.newPage();
 });

@@ -8,7 +8,7 @@ let loginpage;
 
 
 Given('I navigate to the login page', async () => {
-  browser = await chromium.launch({ headless: false });
+  browser = await chromium.launch();
   page = await browser.newPage();
   loginpage = new Loginpage(page);
   await loginpage.Goto();

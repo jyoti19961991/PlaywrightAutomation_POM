@@ -15,7 +15,7 @@ let checkoutpage1;
 let checkoutoverviewpage;
 let checkoutcompletepage;
 
-Given('Login to the application and navigate to Checkout page',{ timeout: 10 * 1000 },  async function () {
+Given('Login to the application and navigate to Checkout page',  async function () {
     loginpage = new Loginpage(this.page);
     await loginpage.Goto();
     await loginpage.Enterusernamepassword();

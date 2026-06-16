@@ -12,7 +12,7 @@ let productspage
 
 
 Given('User is logged in and on Products page', async () => {
-    browser = await chromium.launch({ headless: false });
+    browser = await chromium.launch();
     page = await browser.newPage();
 
     loginpage = new Loginpage(page);
